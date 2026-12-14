@@ -1,0 +1,105 @@
+# Claude Skills for Program and Operations Leaders
+
+Twelve Claude skills I built and use for program management, PMO and operations work. They're free to use and change under the MIT license.
+
+A skill is a folder of instructions that Claude loads on its own when a task matches it. You stop re-explaining the same job in every chat: you ask for the work, and Claude already knows how you want it done.
+
+Every skill here follows the same rule: AI drafts, you decide. None of them sends a message, posts anywhere, or creates tickets without your yes.
+
+---
+
+## The skills
+
+### Executive communication
+
+| Skill | What it does | Best for | Download |
+| --- | --- | --- | --- |
+| [communication-framework-coach](skills/communication-framework-coach/SKILL.md) | Picks the communication framework that fits the situation (BLUF, SCQA, RACI, SBI, SBAR, RAG status, 5 Whys or SPIN), then drafts the message. | Escalations, status reports, scope changes and hard stakeholder conversations | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/communication-framework-coach.zip) |
+| [meeting-prep](skills/meeting-prep/SKILL.md) | Turns an invite, agenda, email thread or notes into a briefing plus talking points and questions, tailored to the type of meeting. | Anyone with an important meeting, interview or negotiation coming up | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/meeting-prep.zip) |
+| [professional-follow-up](skills/professional-follow-up/SKILL.md) | Drafts the next follow-up on an open ask using a Day 1, 4, 7 and 10 cadence, and changes the channel, context, impact or urgency each time. | Chasing approvals, inputs or decisions without nagging | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/professional-follow-up.zip) |
+| [senior-leader-communication](skills/senior-leader-communication/SKILL.md) | Drafts or rewrites executive updates, emails, decks and talking points with six frameworks, so the point lands in the first few seconds. | Briefing executives and senior leaders | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/senior-leader-communication.zip) |
+
+### Program delivery
+
+| Skill | What it does | Best for | Download |
+| --- | --- | --- | --- |
+| [program-dependency-check](skills/program-dependency-check/SKILL.md) | Finds a program's cross-team dependencies with a nine-part checklist, rates each one red, amber or green, and tracks them in Jira or a Claude Sheet. Includes a weekly review mode. | Starting a program, preparing for a steering review, or asking what's blocking you | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/program-dependency-check.zip) |
+| [uat-test-script-builder](skills/uat-test-script-builder/SKILL.md) | Turns a PRD, spec, Slack thread or design link into a UAT test script with instructions, test cases, requirement coverage and a feedback log. | Preparing a launch for user acceptance testing and sign-off | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/uat-test-script-builder.zip) |
+
+### PMO and governance
+
+| Skill | What it does | Best for | Download |
+| --- | --- | --- | --- |
+| [ageo-establishment](skills/ageo-establishment/SKILL.md) | Guides an organization in setting up an AI Governance and Executive Office, from discovery questions through charter, decision rights, readiness gates, a 90-day plan and launch review. | Executives and transformation leaders standing up AI oversight | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/ageo-establishment.zip) |
+| [new-function-business-plan](skills/new-function-business-plan/SKILL.md) | Builds an outcome-led business plan, maturity model, 90-day roadmap and impact report for a new internal function. | Leaders launching or resetting a PMO, Product Ops, RevOps or Data team | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/new-function-business-plan.zip) |
+| [pmo-annual-report](skills/pmo-annual-report/SKILL.md) | Drafts the yearly PMO annual report from Jira, Slack, Gmail and Drive data and saves it as a Google Doc. | PMO leaders reporting the year's results | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/pmo-annual-report.zip) |
+| [pmo-builder](skills/pmo-builder/SKILL.md) | Walks you through building a PMO in five steps, from defining the why to proving value, and says for each service what AI drafts and what a person decides. | Project and program managers asked to start or rebuild a PMO | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/pmo-builder.zip) |
+| [process-review](skills/process-review/SKILL.md) | Audits one team process at a time, puts numbers on its time, cost and handoffs, and recommends keep, redesign or remove for each step. | Department managers and operations leaders looking for efficiency gains | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/process-review.zip) |
+
+### Working with Claude
+
+| Skill | What it does | Best for | Download |
+| --- | --- | --- | --- |
+| [conversation-handoff](skills/conversation-handoff/SKILL.md) | Builds a structured handoff of a long chat (context, decisions, exact facts, open questions and next steps) to paste into a new one. | Long or multi-session work with Claude | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/conversation-handoff.zip) |
+
+---
+
+## How to install
+
+### In the Claude apps (web, desktop and mobile)
+
+1. Download the ZIP for the skill you want from the tables above.
+2. In Claude, open **Customize > Skills**.
+3. Select **+**, then **Create skill**, then **Upload a skill**, and choose the ZIP.
+4. Make sure the skill is turned on.
+
+Skills need code execution turned on in your Claude settings. On Team and Enterprise plans, an owner may need to turn skills on for the organization first. Skills you turn on in Claude also load in Claude Code when you sign in with the same account.
+
+Official guide: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
+### In Claude Code
+
+Copy a skill's folder into your personal skills folder to use it in every project, or into `.claude/skills/` inside a repository to use it in that project only.
+
+```bash
+git clone https://github.com/Ashaki509/claude-skills.git
+mkdir -p ~/.claude/skills
+cp -r claude-skills/skills/meeting-prep ~/.claude/skills/
+```
+
+Official guide: [Skills in Claude Code](https://code.claude.com/docs/en/skills)
+
+---
+
+## How to use them
+
+Ask for the work in plain words, such as "prep me for my call with the CFO" or "run a dependency check for the CRM migration." Claude loads the matching skill on its own. You can also type the skill's name as a command, such as `/meeting-prep`.
+
+## Before you rely on them
+
+- **Make the defaults yours.** professional-follow-up has a Team defaults section for your main channel and escalation path. process-review has a rate table for loaded hourly costs. Edit both to match how your team works.
+- **Connect your tools.** Several skills read from Jira, Slack, Google Drive, Gmail or Zoom when those are connected. Without them, the skill asks you to paste what it needs.
+- **Claude Sheets.** program-dependency-check, uat-test-script-builder and process-review build their output as a Claude Sheet. The first two build an Excel file instead when Claude Sheets isn't available.
+- **Read before you install.** A skill is a set of instructions Claude follows. Open the SKILL.md and check that it fits how you work before you turn it on.
+
+---
+
+## Rebuilding the ZIPs
+
+After you change a skill, run `scripts/build-zips.sh` to rebuild every ZIP in `zips/`. Each ZIP holds the skill's folder at its top level, which is the layout Claude expects on upload.
+
+## More from me
+
+- [PgM OS](https://github.com/Ashaki509/pgm-os): an open-source program management operating system for Claude. It keeps a memory of each program in plain files you own, with more workflows on the way.
+- [TPM Toolkit](https://github.com/Ashaki509/tpm-toolkit): templates for program charters, benefits registers, lessons learned and strategic alignment.
+- [AI tools for PMs and PgMs](https://github.com/Ashaki509/pmpgaiassistant): interactive assistants and a prompt library.
+
+## Feedback
+
+Found a problem or have an idea? [Open an issue](https://github.com/Ashaki509/claude-skills/issues).
+
+## License
+
+[MIT](LICENSE). Use, change and share these skills freely.
+
+Built by **Ashaki Sorrell**, Strategy and Operations Leader. [LinkedIn](https://www.linkedin.com/in/ashakisorrell/)
