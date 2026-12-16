@@ -1,6 +1,6 @@
 # Claude Skills for Program and Operations Leaders
 
-Twelve Claude skills I built and use for program management, PMO and operations work. They're free to use and change under the MIT license.
+Fourteen Claude skills I built and use for program management, PMO and operations work. They're free to use and change under the MIT license.
 
 A skill is a folder of instructions that Claude loads on its own when a task matches it. You stop re-explaining the same job in every chat: you ask for the work, and Claude already knows how you want it done.
 
@@ -15,6 +15,7 @@ Every skill here follows the same rule: AI drafts, you decide. None of them send
 | Skill | What it does | Best for | Download |
 | --- | --- | --- | --- |
 | [communication-framework-coach](skills/communication-framework-coach/SKILL.md) | Picks the communication framework that fits the situation (BLUF, SCQA, RACI, SBI, SBAR, RAG status, 5 Whys or SPIN), then drafts the message. | Escalations, status reports, scope changes and hard stakeholder conversations | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/communication-framework-coach.zip) |
+| [effective-meeting-agenda](skills/effective-meeting-agenda/SKILL.md) | Designs meeting agendas using Roger Schwarz’s HBR principles so topics are questions, time is realistic, and every item has a purpose and process. Produces a downloadable Word agenda. | Leaders who want fewer unprepared, off-track meetings | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/effective-meeting-agenda.zip) |
 | [meeting-prep](skills/meeting-prep/SKILL.md) | Turns an invite, agenda, email thread or notes into a briefing plus talking points and questions, tailored to the type of meeting. | Anyone with an important meeting, interview or negotiation coming up | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/meeting-prep.zip) |
 | [professional-follow-up](skills/professional-follow-up/SKILL.md) | Drafts the next follow-up on an open ask using a Day 1, 4, 7 and 10 cadence, and changes the channel, context, impact or urgency each time. | Chasing approvals, inputs or decisions without nagging | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/professional-follow-up.zip) |
 | [senior-leader-communication](skills/senior-leader-communication/SKILL.md) | Drafts or rewrites executive updates, emails, decks and talking points with six frameworks, so the point lands in the first few seconds. | Briefing executives and senior leaders | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/senior-leader-communication.zip) |
@@ -35,6 +36,12 @@ Every skill here follows the same rule: AI drafts, you decide. None of them send
 | [pmo-annual-report](skills/pmo-annual-report/SKILL.md) | Drafts the yearly PMO annual report from Jira, Slack, Gmail and Drive data and saves it as a Google Doc. | PMO leaders reporting the year's results | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/pmo-annual-report.zip) |
 | [pmo-builder](skills/pmo-builder/SKILL.md) | Walks you through building a PMO in five steps, from defining the why to proving value, and says for each service what AI drafts and what a person decides. | Project and program managers asked to start or rebuild a PMO | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/pmo-builder.zip) |
 | [process-review](skills/process-review/SKILL.md) | Audits one team process at a time, puts numbers on its time, cost and handoffs, and recommends keep, redesign or remove for each step. | Department managers and operations leaders looking for efficiency gains | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/process-review.zip) |
+
+### People and performance
+
+| Skill | What it does | Best for | Download |
+| --- | --- | --- | --- |
+| [expectations-template](skills/expectations-template/SKILL.md) | Coaches managers and ICs through expectation-setting and performance cards, then builds a filled Google Sheet with objectives, Below/At/Above bullets, weights and grades. | Setting expectations, mid-year or annual reviews, and self-assessments | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/expectations-template.zip) |
 
 ### Working with Claude
 
