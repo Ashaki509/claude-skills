@@ -109,4 +109,4 @@ Found a problem or have an idea? [Open an issue](https://github.com/Ashaki509/cl
 
 [MIT](LICENSE). Use, change and share these skills freely.
 
-Built by **Ashaki Sorrell**, Strategy and Operations Leader. [LinkedIn](https://www.linkedin.com/in/ashakisorrell/)
+Built by **Ashaki Sorrell**, Program, Portfolio and Product Leader. [LinkedIn](https://www.linkedin.com/in/ashakisorrell/)
