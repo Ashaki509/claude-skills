@@ -14,7 +14,7 @@ Build a filled expectations / performance card as a native Google Sheet, modeled
 3. **Stay faithful to the template structure.** One sheet, header block + summary narrative + objectives table with the exact columns and rating scale (1 / 3 / 5). Preserve the weighted overall-grade formula.
 4. **Produce a Google Sheet.** Build locally with openpyxl, then upload and convert to a native Google Sheet via the Drive connector. Name the file clearly (e.g. `Expectations - First Last - H1 2026`).
 
-## Step 1 — Clarify role and collect required inputs
+## Step 1: Clarify role and collect required inputs
 
 Ask these questions in one concise batch (use the interactive question tool if available; otherwise a numbered list). Do not proceed to generation until the minimum set is answered.
 
@@ -31,20 +31,20 @@ Ask these questions in one concise batch (use the interactive question tool if a
 - Recent: accomplishments in the period, what stood out, customer/user feedback, constructive feedback
 - Next: 6-month focus areas and partnership goals
 
-**Objectives (usually 2–5)**
+**Objectives (usually 2 to 5)**
 For each objective collect:
 - Letter label (A, B, C …) and short name/description
 - Key Results (optional free text)
-- 3–5 concrete bullets for **Below Expectations (1)**
-- 3–5 concrete bullets for **At Expectations (3)**
-- 3–5 concrete bullets for **Above Expectations (5)**
+- 3 to 5 concrete bullets for **Below Expectations (1)**
+- 3 to 5 concrete bullets for **At Expectations (3)**
+- 3 to 5 concrete bullets for **Above Expectations (5)**
 - Weight (percent; all weights must sum to 100 %)
-- Self Grade (1–5 scale) and/or Mgr Grade (1–5 scale)
+- Self Grade (1 to 5 scale) and/or Mgr Grade (1 to 5 scale)
 - Notes (optional)
 
 If the user supplies incomplete bullets or unbalanced weights, coach them (see Step 2) rather than inventing content.
 
-## Step 2 — Coach the conversation
+## Step 2: Coach the conversation
 
 While gathering inputs (or after the first batch), actively help the user improve the quality of the card:
 
@@ -54,11 +54,11 @@ While gathering inputs (or after the first batch), actively help the user improv
 - For managers: balance recognition with constructive feedback; avoid pure praise or pure criticism.
 - For ICs: help articulate impact and evidence so the self-grade is defensible.
 - Suggest tightening the Summary so Long-term / Recent / Next each stay to a short paragraph.
-- If the user is stuck, offer 1–2 example phrasings drawn only from the structure of the original template (never from other people or fabricated company data).
+- If the user is stuck, offer 1 to 2 example phrasings drawn only from the structure of the original template (never from other people or fabricated company data).
 
 Do not generate the final sheet until the user confirms the content is ready.
 
-## Step 3 — Build the Google Sheet
+## Step 3: Build the Google Sheet
 
 ### Layout (single sheet named “Expectation Card”)
 
@@ -70,7 +70,7 @@ Row 3:  B = "Title"         C = [Title]
 Row 4:  B = "Last Grade"    C = [number or blank]
 Row 5:  B = "Hire Date"     C = [date or blank]
 
-Row 7–9 (merged):
+Rows 7 to 9 (merged):
   B7:B9 = "Summary"
   C7:J9 = the full narrative text (Long-term / Recent / Next paragraphs)
 
@@ -88,14 +88,14 @@ Row 11 (header, bold, wrap):
 Rows 12+ : one row per objective (A, B, C …)
   - Weight stored as decimal (0.5 for 50 %)
   - Bullets kept as multi-line text with leading “- ”
-  - Grades as numbers 1–5
+  - Grades as numbers 1 to 5
 
 Final row after objectives:
   H = =SUMPRODUCT(G12:G[last],H12:H[last])
   I = =SUMPRODUCT(G12:G[last],I12:I[last])
 ```
 
-Use Arial throughout. Bold the label cells in column B and the header row. Enable wrap text on the Summary cell and the three expectation columns. Set reasonable column widths (B ≈ 18, C ≈ 20, D–F ≈ 22, G–I ≈ 10, J ≈ 15). Merge the Summary cells exactly as the original (B7:B9 and C7:J9).
+Use Arial throughout. Bold the label cells in column B and the header row. Enable wrap text on the Summary cell and the three expectation columns. Set reasonable column widths (B ≈ 18, C ≈ 20, D to F ≈ 22, G to I ≈ 10, J ≈ 15). Merge the Summary cells exactly as the original (B7:B9 and C7:J9).
 
 ### Technical build sequence
 
