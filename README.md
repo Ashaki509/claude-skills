@@ -1,14 +1,42 @@
 # Claude Skills for Program and Operations Leaders
 
-Fourteen Claude skills I built and use for program management, PMO and operations work. They're free to use and change under the MIT license.
+Twenty-three Claude skills I built and use to lead: building alignment, making decisions, and running programs, PMOs and operations. They're free to use and change under the MIT license.
 
 A skill is a folder of instructions that Claude loads on its own when a task matches it. You stop re-explaining the same job in every chat: you ask for the work, and Claude already knows how you want it done.
 
-Every skill here follows the same rule: AI drafts, you decide. None of them sends a message, posts anywhere, or creates tickets without your yes.
+Every skill here follows the same rule: AI drafts, you decide. None of them sends a message, posts anywhere, or creates tickets without your yes. The leadership skills prepare you for the conversation. They never have it for you.
 
 ---
 
 ## The skills
+
+### Leadership and decision-making
+
+Nine frameworks for moving people from agreement to action, in the order you'd use them.
+
+#### Before the conversation
+
+| Skill | What it does | Best for | Download |
+| --- | --- | --- | --- |
+| [four-ds-diagnosis](skills/four-ds-diagnosis/SKILL.md) | Works out why an agreed proposal has stalled, then plans the next move: Diagnose, Demonstrate, Drive a decision, Draw a line. | Proposals that got a yes and then went nowhere | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/four-ds-diagnosis.zip) |
+| [scarf-resistance-check](skills/scarf-resistance-check/SKILL.md) | Finds the social threat behind resistance (status, certainty, autonomy, relatedness or fairness) and plans moves that lower it. | Change managers and people leaders facing defensive pushback | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/scarf-resistance-check.zip) |
+| [calibrated-questions](skills/calibrated-questions/SKILL.md) | Writes open What and How questions that surface constraints and get people to own the next step without getting defensive. | Conversations with people who nod along but don't follow through | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/calibrated-questions.zip) |
+
+#### Make the case
+
+| Skill | What it does | Best for | Download |
+| --- | --- | --- | --- |
+| [gap-and-gain-framing](skills/gap-and-gain-framing/SKILL.md) | Pairs the gap between where things stand and what's needed with the concrete gain of closing it. | Pitches for issues people treat as low priority | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/gap-and-gain-framing.zip) |
+| [cost-link-business-case](skills/cost-link-business-case/SKILL.md) | Links a recommendation and the cost of waiting to a metric the stakeholder owns: time, performance, revenue or customer satisfaction. | Business cases that need to show why now | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/cost-link-business-case.zip) |
+| [pre-wiring-alignment](skills/pre-wiring-alignment/SKILL.md) | Plans one-on-ones before a big group decision: who to meet, in what order, what to ask and how to fold in concerns. | Steering committees and cross-department decisions | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/pre-wiring-alignment.zip) |
+
+#### Decide and let go
+
+| Skill | What it does | Best for | Download |
+| --- | --- | --- | --- |
+| [decision-funnel-close](skills/decision-funnel-close/SKILL.md) | Narrows a discussion from one shared concern to two options, a recommendation and an explicit yes or no. | Meetings that end in vague agreement | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/decision-funnel-close.zip) |
+| [pilot-two-way-door](skills/pilot-two-way-door/SKILL.md) | Tests whether a decision is reversible, then designs a small, time-boxed pilot with success criteria and an exit plan. | Risk-averse stakeholders and new tools or ways of working | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/pilot-two-way-door.zip) |
+| [circle-of-influence-focus](skills/circle-of-influence-focus/SKILL.md) | Sorts what you control, influence and can't change, checks every influence path, and decides where your energy goes. | Blockers and dependencies that won't move | [ZIP](https://github.com/Ashaki509/claude-skills/raw/main/zips/circle-of-influence-focus.zip) |
 
 ### Executive communication
 
@@ -80,7 +108,7 @@ Official guide: [Skills in Claude Code](https://code.claude.com/docs/en/skills)
 
 ## How to use them
 
-Ask for the work in plain words, such as "prep me for my call with the CFO" or "run a dependency check for the CRM migration." Claude loads the matching skill on its own. You can also type the skill's name as a command, such as `/meeting-prep`.
+Ask for the work in plain words, such as "prep me for my call with the CFO," "my proposal got a yes three weeks ago and nothing has happened," or "run a dependency check for the CRM migration." Claude loads the matching skill on its own. You can also type the skill's name as a command, such as `/meeting-prep`.
 
 ## Before you rely on them
 
@@ -90,6 +118,19 @@ Ask for the work in plain words, such as "prep me for my call with the CFO" or "
 - **Read before you install.** A skill is a set of instructions Claude follows. Open the SKILL.md and check that it fits how you work before you turn it on.
 
 ---
+
+## Frameworks and credits
+
+Several skills build on published frameworks. Credit goes to their authors:
+
+- **SCARF model:** David Rock, NeuroLeadership Journal (2008)
+- **Calibrated questions:** Chris Voss with Tahl Raz, Never Split the Difference (2016)
+- **One-way and two-way doors:** Jeff Bezos, 2015 letter to Amazon shareholders
+- **Circle of Influence:** Stephen R. Covey, The 7 Habits of Highly Effective People (1989)
+- **Nemawashi (pre-wiring):** a Japanese consensus-building practice associated with Toyota's management system
+- **Agenda design:** Roger Schwarz, Harvard Business Review (2015)
+
+The Four Ds, Gap and Gain framing, Cost Link and Decision Funnel skills put common leadership practices into a repeatable form.
 
 ## Rebuilding the ZIPs
 
