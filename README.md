@@ -81,12 +81,16 @@ Nine frameworks for moving people from agreement to action, in the order you'd u
 
 ## How to install
 
-### In the Claude apps (web, desktop and mobile)
+### In the Claude apps (web and desktop)
+
+Upload skills from claude.ai in a browser or from the Claude desktop app.
 
 1. Download the ZIP for the skill you want from the tables above.
-2. In Claude, open **Customize > Skills**.
-3. Select **+**, then **Create skill**, then **Upload a skill**, and choose the ZIP.
-4. Make sure the skill is turned on.
+2. In Claude, select **Plugins** in the sidebar, or go to claude.ai/plugins.
+3. Select **Add**, then **Upload plugin**, and choose the ZIP.
+4. The skill appears under **Your plugins**. Repeat for each skill you want.
+
+If your sidebar still says **Customize**, use the older path: go to **Customize > Skills**, select **+**, then **+ Create skill**, then **Upload a skill**.
 
 Skills need code execution turned on in your Claude settings. On Team and Enterprise plans, an owner may need to turn skills on for the organization first. Skills you turn on in Claude also load in Claude Code when you sign in with the same account.
 
@@ -108,7 +112,7 @@ Official guide: [Skills in Claude Code](https://code.claude.com/docs/en/skills)
 
 ## How to use them
 
-Ask for the work in plain words, such as "prep me for my call with the CFO," "my proposal got a yes three weeks ago and nothing has happened," or "run a dependency check for the CRM migration." Claude loads the matching skill on its own. You can also type the skill's name as a command, such as `/meeting-prep`.
+Ask for the work in plain words, such as "prep me for my call with the CFO," "my proposal got a yes three weeks ago and nothing has happened," or "run a dependency check for the CRM migration." Claude loads the matching skill on its own. To pick one yourself, select **+** or type **/** in a chat and choose the skill.
 
 ## Before you rely on them
 
