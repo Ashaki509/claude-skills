@@ -111,7 +111,7 @@ Copy and customize this file. It already contains:
 
 ## References
 
-- Full original principles and sample language → `references/schwarz-hbr-principles.md`
+- Source article, link and how to cite it → `references/schwarz-hbr-principles.md`
 - Detailed process examples → `references/process-examples.md`
 
 ## Anti-patterns to Avoid
