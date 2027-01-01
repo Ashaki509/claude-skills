@@ -174,4 +174,3 @@ Keep responses clear and well-organized. Use numbered steps and short bullets. A
 ## About This Skill
 
 Curated by Ashaki Sorrell
-LinkedIn: https://www.linkedin.com/in/ashakisorrell/

@@ -1,0 +1,19 @@
+{
+  "name": "delivery-influence",
+  "version": "1.0.0",
+  "description": "Influence without authority: diagnose stalled decisions, make the case, line up support, get to a yes or no, and follow up well.",
+  "author": {
+    "name": "Ashaki Sorrell",
+    "url": "https://github.com/Ashaki509"
+  },
+  "homepage": "https://github.com/Ashaki509/claude-skills",
+  "repository": "https://github.com/Ashaki509/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "leadership",
+    "influence",
+    "decision-making",
+    "stakeholders",
+    "change-management"
+  ]
+}

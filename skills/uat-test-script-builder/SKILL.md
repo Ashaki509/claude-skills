@@ -1,6 +1,6 @@
 ---
 name: "uat-test-script-builder"
-description: "Build a UAT test script for a launch from a PRD, spec, Slack thread or design link, as a Claude Sheet with instructions, test cases, coverage and a feedback log. Use for UAT or QA sign-off."
+description: "Build a UAT test script for a launch from a PRD, spec, chat thread or design link, as a Claude Sheet with instructions, test cases, coverage and a feedback log. Use for UAT or QA sign-off."
 ---
 
 # UAT Test Script Builder
@@ -21,7 +21,7 @@ Turn launch material into a user acceptance testing (UAT) script that testers ca
 
 ## Step 1: Gather the sources
 
-1. Take whatever the person gives: a PRD, spec, Slack thread, Figma or design link, design doc, Jira epic, release notes or a description in chat.
+1. Take whatever the person gives: a PRD, spec, chat thread, design link, design doc, tracker epic, release notes or a description in chat.
 2. Read each source with the connected tool. If one cannot be reached, say so in one line and ask for it to be pasted.
 3. In one short message, ask only for what the sources do not say (four questions at most):
    - Launch name and target date
@@ -45,7 +45,7 @@ Work from the requirements, not from the screens.
 3. Write every case so a tester who has never seen the product can run it: preconditions, one action per numbered step, exact test data, and one observable expected result.
 4. Set a priority for each case: **Critical** (a failure blocks launch), **High**, **Medium** or **Low**.
 5. Never invent behavior the sources do not state. When an expected result is unclear, write [Confirm: the question] in the Expected result and list it under Open questions.
-6. Use clearly fake test data (test.user@example.com, 4242 test cards, Sample Co). Never use real customer data.
+6. Use clearly fake test data (test.user@example.com, test card numbers, "Sample account"). Never use real customer data.
 7. Check coverage before building: every requirement has at least one case, and every Critical requirement has a happy path and a negative case.
 
 ## Step 3: Create the Claude Sheet
@@ -89,7 +89,7 @@ Give the link and, in a few lines: the number of cases by priority, any requirem
 
 Offer these only when they fit, and send nothing without a yes on the exact text and recipients:
 
-- **Tester kickoff message** (Slack or email): what is being tested, the UAT window, the sheet link, how to record results and log feedback, and who to ask for help.
+- **Tester kickoff message** (chat or email): what is being tested, the UAT window, the sheet link, how to record results and log feedback, and who to ask for help.
 - **Status check** ("What's our UAT status?"): read the sheet and report progress, failures, blocked cases, open defects by severity, and whether the exit criteria are met.
 - **Sign-off summary:** results against the exit criteria, open defects with severity and owner, known issues accepted for launch, and a recommendation of Go, Go with conditions, or No go. The sign-off owner makes the call.
 

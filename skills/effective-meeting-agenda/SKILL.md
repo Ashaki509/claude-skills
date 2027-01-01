@@ -1,11 +1,11 @@
 ---
 name: effective-meeting-agenda
-description: Create and improve meeting agendas using Roger Schwarz HBR principles. Use when the user asks for a meeting agenda, agenda template, how to design an effective agenda, meeting planning help, or wants to fix unprepared or off-track meetings. Produces a downloadable Word agenda and coaching on the 10 design principles.
+description: Create and improve meeting agendas using Roger Schwarz's agenda design principles. Use when the user asks for a meeting agenda, agenda template, how to design an effective agenda, meeting planning help, or wants to fix unprepared or off-track meetings. Produces a downloadable Word agenda and coaching on the 10 design principles.
 ---
 
 # Effective Meeting Agenda Skill
 
-Design meeting agendas that prevent unprepared participants, off-track discussion, and wasted time. Follow Roger Schwarz’s HBR framework (2015).
+Design meeting agendas that prevent unprepared participants, off-track discussion, and wasted time. Follow Roger Schwarz's agenda design framework (2015).
 
 ## When to Activate
 
@@ -73,14 +73,14 @@ Ask only for what is needed:
 
 ### 3. Deliver the output
 
-**Always produce a downloadable Word document** using the template in `assets/Effective_Meeting_Agenda_Template.docx` as the base.
+**Produce a downloadable Word document** with the layout under Document layout. If the user has their own agenda template, use that instead.
 
 - Customize the header (title, date, time, location, facilitator, attendees)
 - Fill the agenda table with the designed items
 - Include the decision-rule language and action-items table
-- Keep the “How to Build & Use” coaching section so the user learns the method
+- Add a short "How to use this agenda" section at the end so the user learns the method
 
-If the user only wants advice (no document), still offer the template.
+If the user only wants advice, give it in the chat and offer the document.
 
 ### 4. Coach on usage
 
@@ -91,19 +91,15 @@ Remind the user to:
 - Capture action items live
 - Run the Plus/Delta and review it next time
 
-## Template Location
+## Document layout
 
-`assets/Effective_Meeting_Agenda_Template.docx`
+Build the document in this order, using a Word document skill if one is available:
 
-Copy and customize this file. It already contains:
-- Professional header and footer
-- Meeting info fields
-- Full 10-principle coaching section
-- Agenda table with correct columns (Time | Topic-as-Question | Purpose | Process | Leader | Prep)
-- Sample question-based topics
-- Decision-rule language
-- Action-items table
-- Plus/Delta closing item
+1. **Title and meeting details:** title, date, time, location or link, facilitator, attendees, and the desired outcome in one sentence
+2. **Agenda table:** Time | Topic as a question | Purpose | Process | Leader | Preparation. The first row is "Review and modify the agenda as needed" and the last row is Plus/Delta
+3. **Decision rule:** the wording below, for any item that ends in a decision
+4. **Action items table:** Action | Owner | Due date, left blank to fill in live
+5. **How to use this agenda:** the 10 design rules, one line each
 
 ## Decision-Rule Language (include when relevant)
 
@@ -111,7 +107,7 @@ Copy and customize this file. It already contains:
 
 ## References
 
-- Source article, link and how to cite it → `references/schwarz-hbr-principles.md`
+- Source article, link and how to cite it → `references/agenda-design-source.md`
 - Detailed process examples → `references/process-examples.md`
 
 ## Anti-patterns to Avoid

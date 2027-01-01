@@ -1,0 +1,19 @@
+{
+  "name": "delivery-comms",
+  "version": "1.0.0",
+  "description": "Executive communication: steering packs, escalations, senior leader updates, meeting prep and agendas.",
+  "author": {
+    "name": "Ashaki Sorrell",
+    "url": "https://github.com/Ashaki509"
+  },
+  "homepage": "https://github.com/Ashaki509/claude-skills",
+  "repository": "https://github.com/Ashaki509/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "executive-communication",
+    "steering-committee",
+    "escalation",
+    "meetings",
+    "stakeholders"
+  ]
+}

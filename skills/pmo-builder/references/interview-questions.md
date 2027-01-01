@@ -2,7 +2,7 @@
 
 Use these in Step 1. Pick 8 to 10 for each interview. Start with the themes that matter most for the audience.
 
-Question themes adapted from "Questions to Ask When Setting Up a PMO" (Bridge the Gap Consulting, LLC).
+Question themes adapted from the published guide "Questions to Ask When Setting Up a PMO".
 
 ## Power and structure (executives, owners)
 - Where does decision-making power sit in the company: owner, executives, middle layer, or somewhere else?

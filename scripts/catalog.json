@@ -1,0 +1,49 @@
+{
+  "marketplace": "delivery-leader-skills",
+  "version": "1.0.0",
+  "description": "40 skills and 10 workflows in 6 plugins for program, project, PMO and engineering delivery leaders. AI drafts, you decide.",
+  "plugins": [
+    {
+      "name": "delivery-planning",
+      "description": "Planning and kickoff: charters, milestone plans, capacity checks, kickoff prep and kickoff follow-through.",
+      "keywords": ["program-management", "project-management", "charter", "milestones", "capacity", "kickoff"],
+      "workflows": ["start-program"],
+      "skills": ["program-charter", "milestone-plan", "capacity-check", "program-kickoff-prep", "program-kickoff-wrap"]
+    },
+    {
+      "name": "delivery-control",
+      "description": "Risks, status and launch: RAID logs, dependencies, status reports, change requests, user acceptance testing, launch readiness and retrospectives.",
+      "keywords": ["program-management", "raid", "dependencies", "status-report", "change-control", "uat", "launch"],
+      "workflows": ["weekly-status", "launch-check"],
+      "skills": ["raid-log", "program-dependency-check", "status-report", "change-request", "uat-test-script-builder", "launch-readiness", "program-retrospective"]
+    },
+    {
+      "name": "delivery-influence",
+      "description": "Influence without authority: diagnose stalled decisions, make the case, line up support, get to a yes or no, and follow up well.",
+      "keywords": ["leadership", "influence", "decision-making", "stakeholders", "change-management"],
+      "workflows": ["unstick-decision", "win-approval"],
+      "skills": ["four-ds-diagnosis", "scarf-resistance-check", "calibrated-questions", "gap-and-gain-framing", "cost-link-business-case", "pre-wiring-alignment", "decision-funnel-close", "pilot-two-way-door", "circle-of-influence-focus", "professional-follow-up"]
+    },
+    {
+      "name": "delivery-comms",
+      "description": "Executive communication: steering packs, escalations, senior leader updates, meeting prep and agendas.",
+      "keywords": ["executive-communication", "steering-committee", "escalation", "meetings", "stakeholders"],
+      "workflows": ["steering-prep", "escalate"],
+      "skills": ["senior-leader-communication", "communication-framework-coach", "steering-pack", "escalation-brief", "meeting-prep", "effective-meeting-agenda"]
+    },
+    {
+      "name": "delivery-pmo",
+      "description": "PMO and governance: build a PMO, score intake, set decision rights, track benefits, review processes and govern AI.",
+      "keywords": ["pmo", "governance", "intake", "prioritization", "benefits-realization", "ai-governance"],
+      "workflows": ["stand-up-pmo", "review-intake"],
+      "skills": ["pmo-builder", "new-function-business-plan", "intake-scoring", "decision-rights", "benefits-tracker", "process-review", "pmo-annual-report", "ageo-establishment"]
+    },
+    {
+      "name": "delivery-team",
+      "description": "Team and coaching: review updates for strategic thinking, coach with questions, set expectations and hand work over cleanly.",
+      "keywords": ["coaching", "team-leadership", "performance", "expectations", "handoff"],
+      "workflows": ["coach-update"],
+      "skills": ["strategic-update-review", "strategic-coaching-questions", "expectations-template", "conversation-handoff"]
+    }
+  ]
+}

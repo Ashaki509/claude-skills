@@ -83,4 +83,4 @@ Keep it in the chat unless the user asks for a document.
 
 ## Credit
 
-The SCARF model was developed by David Rock and published in the NeuroLeadership Journal in 2008.
+The SCARF model was developed by David Rock and published in 2008.

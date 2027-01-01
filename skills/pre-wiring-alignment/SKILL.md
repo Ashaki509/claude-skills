@@ -90,4 +90,4 @@ Keep it in the chat unless the user asks for a document.
 
 ## Credit
 
-Nemawashi is a Japanese practice of building consensus informally before a formal decision, widely associated with Toyota's management system.
+Nemawashi is a Japanese practice of building consensus informally before a formal decision, widely used in Japanese manufacturing.

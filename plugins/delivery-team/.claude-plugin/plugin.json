@@ -1,0 +1,19 @@
+{
+  "name": "delivery-team",
+  "version": "1.0.0",
+  "description": "Team and coaching: review updates for strategic thinking, coach with questions, set expectations and hand work over cleanly.",
+  "author": {
+    "name": "Ashaki Sorrell",
+    "url": "https://github.com/Ashaki509"
+  },
+  "homepage": "https://github.com/Ashaki509/claude-skills",
+  "repository": "https://github.com/Ashaki509/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "coaching",
+    "team-leadership",
+    "performance",
+    "expectations",
+    "handoff"
+  ]
+}

@@ -2,7 +2,7 @@
 
 Use in Steps 2 and 3. A PMO does not need every service. Pick the 8 to 10 that matter for the baseline, and 5 to 7 to start with.
 
-Service names and the five-level idea are adapted from PMI, "Common PMO Services and Their Five Levels of Maturity" (2024). The level descriptions below are general signals written for this skill. For the detailed level descriptions of each service, use the original PMI document if you have access.
+Service names and the five-level idea are adapted from "Common PMO Services and Their Five Levels of Maturity" (2024). The level descriptions below are general signals written for this skill. For the detailed level descriptions of each service, use the original document if you have access.
 
 ## The five levels (general signals)
 

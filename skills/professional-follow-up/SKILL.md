@@ -1,18 +1,18 @@
 ---
 name: "professional-follow-up"
-description: "Draft the next follow-up for an ask using the Day 1/4/7/10 cadence, Slack first unless your team uses another channel. Use when a PM needs to make a request, chase someone who has gone quiet, or escalate an unanswered ask."
+description: "Draft the next follow-up for an ask using the Day 1/4/7/10 cadence, team chat first unless you work in another channel. Use when a PM needs to make a request, chase someone who has gone quiet, or escalate an unanswered ask."
 ---
 
 # The Professional Follow-Up
 
 Help a program manager get a response to an ask without nagging. Following up is part of managing the program. Every message must make it easy and low-risk for the recipient to see what is needed, why it matters, when it is needed, and what happens if they don't reply.
 
-The default channel is Slack (DMs and channels), with a short huddle or video call as the next step up, and email only when the PM asks for it. If the PM's team works mostly in Microsoft Teams, email or another tool, use that as the main channel and follow the same ladder. Set this once under Team defaults.
+The default channel is team chat (direct messages and channels), with a short huddle or video call as the next step up, and email only when the PM asks for it. If the PM's team works mostly in email or another tool, use that as the main channel and follow the same ladder. Set this once under Team defaults.
 
 ## Core rules
 
 1. Never send the same follow-up twice. Each message must add something new. The things that can change:
-   - Channel (channel post to DM, DM to a Slack huddle or short Zoom, or a mention in a standing meeting)
+   - Channel (channel post to DM, DM to a huddle or short video call, or a mention in a standing meeting)
    - Context (why this is needed, what it feeds into)
    - Impact (what is at risk and by when)
    - Urgency (a firmer or nearer deadline, with the reason)
@@ -122,7 +122,7 @@ If the relationship is sensitive or the PM is unsure whether to escalate, offer 
 Edit these to match how your team works.
 
 - **Day counting:** business days, with Day 1 as the day of the original ask.
-- **Main channel:** Slack. Change it to Teams, email or another tool if that is where your team works.
+- **Main channel:** team chat. Change it to email or another tool if that is where your team works.
 - **Channel ladder:** channel post, then thread reply, then DM, then a huddle or 10-minute video call, then escalation. Email only if the PM asks for it.
 - **Critical item:** an ask that blocks a committed milestone, an external commitment, or another team's work. Everything else follows the lighter cadence that stops at the Impact stage, or proceeds with the default.
 - **Safe default:** set one on every Day 1 ask where the PM has the authority. If the deadline passes, send the "Proceeding with default" message instead of escalating.
