@@ -33,6 +33,8 @@ Plain words work too: "prep me for my steering committee on Thursday" or "my pro
 
 ### In the Claude apps (web and desktop)
 
+![Animated drawing of the install steps: open Plugins, select Add and then Add marketplace, enter Ashaki509/claude-skills, add the plugins you want, then type a slash to pick a workflow.](docs/images/install-steps.gif)
+
 1. Open **Plugins** in the sidebar, or go to claude.ai/plugins. If your sidebar says **Customize**, open it and choose the **Plugins** tab.
 2. Select **Add**, then **Add marketplace**.
 3. Enter `Ashaki509/claude-skills`.
