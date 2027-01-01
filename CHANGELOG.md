@@ -2,6 +2,12 @@
 
 Versions follow [semantic versioning](https://semver.org/). All six plugins share one version.
 
+## 1.1.1
+
+### Changed
+
+- The Further reading sections now show only the links. The guidance for Claude moved into each skill's rules.
+
 ## 1.1.0
 
 ### Added

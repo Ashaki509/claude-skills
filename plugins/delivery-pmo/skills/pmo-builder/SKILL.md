@@ -79,10 +79,11 @@ When asked for a plan, use `references/100-day-plan.md`. Fill it from what is kn
 - Remind the user once, early, to anonymize names and confidential details unless their organization has approved the AI tool for that data.
 - Stay on the current step. Do not jump ahead unless asked.
 - If file creation is available, offer to save a deliverable as a document.
+- Mention a post from Further reading only when the user wants to go deeper, and describe it only as the list does.
 
 ## Further reading
 
-Posts by Ashaki Sorrell on this topic. Offer the one that fits best when the user wants to go deeper. Otherwise, leave these out of the reply. Describe a post only as it is described here, unless you have read it.
+More from Ashaki Sorrell on this topic:
 
 - [The PgM in an AI-native PMO](https://lnkd.in/p/gR4XrHUj): five shifts in the program manager role, with a guide
 - [10 operating moves for predictable delivery](https://lnkd.in/p/gqjgMysQ): a field guide for running a portfolio
