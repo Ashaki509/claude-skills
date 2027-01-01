@@ -81,4 +81,4 @@ The door test result, the pilot design, the exit plan and the two drafts. Keep i
 
 ## Credit
 
-The idea of one-way and two-way doors comes from Jeff Bezos's 2015 letter to Amazon shareholders, which separated hard-to-reverse decisions from reversible ones.
+The idea of one-way and two-way doors comes from Jeff Bezos's 2015 shareholder letter, which separated hard-to-reverse decisions from reversible ones.

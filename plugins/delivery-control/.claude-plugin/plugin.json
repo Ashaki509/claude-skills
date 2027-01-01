@@ -1,0 +1,21 @@
+{
+  "name": "delivery-control",
+  "version": "1.0.0",
+  "description": "Risks, status and launch: RAID logs, dependencies, status reports, change requests, user acceptance testing, launch readiness and retrospectives.",
+  "author": {
+    "name": "Ashaki Sorrell",
+    "url": "https://github.com/Ashaki509"
+  },
+  "homepage": "https://github.com/Ashaki509/claude-skills",
+  "repository": "https://github.com/Ashaki509/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "program-management",
+    "raid",
+    "dependencies",
+    "status-report",
+    "change-control",
+    "uat",
+    "launch"
+  ]
+}

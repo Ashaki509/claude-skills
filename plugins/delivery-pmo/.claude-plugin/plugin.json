@@ -1,0 +1,20 @@
+{
+  "name": "delivery-pmo",
+  "version": "1.0.0",
+  "description": "PMO and governance: build a PMO, score intake, set decision rights, track benefits, review processes and govern AI.",
+  "author": {
+    "name": "Ashaki Sorrell",
+    "url": "https://github.com/Ashaki509"
+  },
+  "homepage": "https://github.com/Ashaki509/claude-skills",
+  "repository": "https://github.com/Ashaki509/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "pmo",
+    "governance",
+    "intake",
+    "prioritization",
+    "benefits-realization",
+    "ai-governance"
+  ]
+}

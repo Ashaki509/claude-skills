@@ -1,6 +1,6 @@
 ---
 name: "pmo-annual-report"
-description: "Draft the yearly PMO annual report from Jira, Slack and Gmail data and save it as a Google Doc. Use for the annual report or the December 1 scheduled run."
+description: "Draft the yearly PMO annual report from your work tracker, chat and email data and save it as a document. Use for the annual report or the December 1 scheduled run."
 ---
 
 # PMO Annual Report
@@ -11,10 +11,10 @@ Use this skill when asked to create the PMO annual report, or when the yearly sc
 Use the current calendar year (Jan 1 to Dec 31). Next year's priorities refer to the following year.
 
 ## 2. Gather data (read only)
-- Jira: projects completed, in progress and in the approved pipeline; planned vs actual dates; budget and effort fields if tracked; people assigned.
-- Slack: PMO and project channels for milestones, risks, wins and stakeholder praise, quarter by quarter.
-- Gmail: stakeholder feedback, survey results, executive updates, and any earlier annual report.
-- Google Drive: last year's PMO annual report, for year over year comparison and tone.
+- Work tracker: projects completed, in progress and in the approved pipeline; planned vs actual dates; budget and effort fields if tracked; people assigned.
+- Team chat: PMO and project channels for milestones, risks, wins and stakeholder praise, quarter by quarter.
+- Email: stakeholder feedback, survey results, executive updates, and any earlier annual report.
+- Shared drive: last year's PMO annual report, for year over year comparison and tone.
 
 Never invent figures. If a metric cannot be found, write [DATA NEEDED: metric, likely source] in place and collect every gap in an Open items list at the top of the document.
 
@@ -43,4 +43,4 @@ Never invent figures. If a metric cannot be found, write [DATA NEEDED: metric, l
 - Total length 8 to 12 pages excluding appendix.
 
 ## 6. Deliver
-Create a Google Doc in Drive titled "PMO Annual Report [Year] (Draft)" with an Open items list at the top. Reply with a two sentence summary, the headline numbers, and how many data gaps need the PMO lead's input.
+Create a document, in the format and place the PMO lead prefers, titled "PMO Annual Report [Year] (Draft)" with an Open items list at the top. Reply with a two sentence summary, the headline numbers, and how many data gaps need the PMO lead's input.

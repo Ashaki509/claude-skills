@@ -10,7 +10,7 @@ Help the user explain complex work to executives and senior leaders so the point
 ## When to use
 
 - Preparing a spoken update, a hallway answer, or the opening lines for a meeting with a senior leader
-- Writing an email, Slack update, memo or deck for executives
+- Writing an email, chat update, memo or deck for executives
 - Rewriting a draft that is too long, too technical, or buries the point
 - Prepping for the questions a leader is likely to ask
 
@@ -21,7 +21,7 @@ Work out these four things from what the user shared. Ask only for what is missi
 1. **The point**: the one thing the leader must know
 2. **The ask**: decision, approval, resources, awareness, or help removing a blocker, and by when
 3. **The audience**: who the leader is, what they own, how close they are to this topic
-4. **The channel**: spoken (meeting, call, hallway), written (email, Slack, memo), or a deck
+4. **The channel**: spoken (meeting, call, hallway), written (email, chat, memo), or a deck
 
 ## Step 2: Pick the framework
 

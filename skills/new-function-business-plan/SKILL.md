@@ -25,7 +25,7 @@ This is a multi-part deliverable, so ask clarifying questions first. Keep them s
 - Top known pain points or sponsor priorities, if any?
 - Industry constraints that shape the work (for example regulatory, privacy, audit, safety, security)?
 - What exists already (strategy docs, OKRs, current metrics, tooling)?
-- Desired output: full plan, template to fill in, pre-filled draft, LinkedIn-style post, or a doc to share?
+- Desired output: full plan, template to fill in, pre-filled draft, short social post, or a doc to share?
 
 If the user is unavailable or says to proceed, state your assumptions at the top and continue.
 

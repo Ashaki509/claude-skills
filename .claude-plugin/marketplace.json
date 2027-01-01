@@ -1,0 +1,46 @@
+{
+  "name": "delivery-leader-skills",
+  "description": "40 skills and 10 workflows in 6 plugins for program, project, PMO and engineering delivery leaders. AI drafts, you decide.",
+  "owner": {
+    "name": "Ashaki Sorrell",
+    "url": "https://github.com/Ashaki509"
+  },
+  "plugins": [
+    {
+      "name": "delivery-planning",
+      "source": "./plugins/delivery-planning",
+      "description": "Planning and kickoff: charters, milestone plans, capacity checks, kickoff prep and kickoff follow-through.",
+      "category": "productivity"
+    },
+    {
+      "name": "delivery-control",
+      "source": "./plugins/delivery-control",
+      "description": "Risks, status and launch: RAID logs, dependencies, status reports, change requests, user acceptance testing, launch readiness and retrospectives.",
+      "category": "productivity"
+    },
+    {
+      "name": "delivery-influence",
+      "source": "./plugins/delivery-influence",
+      "description": "Influence without authority: diagnose stalled decisions, make the case, line up support, get to a yes or no, and follow up well.",
+      "category": "productivity"
+    },
+    {
+      "name": "delivery-comms",
+      "source": "./plugins/delivery-comms",
+      "description": "Executive communication: steering packs, escalations, senior leader updates, meeting prep and agendas.",
+      "category": "productivity"
+    },
+    {
+      "name": "delivery-pmo",
+      "source": "./plugins/delivery-pmo",
+      "description": "PMO and governance: build a PMO, score intake, set decision rights, track benefits, review processes and govern AI.",
+      "category": "productivity"
+    },
+    {
+      "name": "delivery-team",
+      "source": "./plugins/delivery-team",
+      "description": "Team and coaching: review updates for strategic thinking, coach with questions, set expectations and hand work over cleanly.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,14 +1,12 @@
 # Source: Roger Schwarz on agenda design
 
-**Article:** "How to Design an Agenda for an Effective Meeting," by Roger Schwarz, published on hbr.org on March 19, 2015.
+**Article:** "How to Design an Agenda for an Effective Meeting," by Roger Schwarz, published on March 19, 2015. Search for the title to read the original.
 
-**Read it here:** https://hbr.org/2015/03/how-to-design-an-agenda-for-an-effective-meeting
-
-Roger Schwarz is an organizational psychologist and leadership team consultant who leads Roger Schwarz & Associates.
+Roger Schwarz is an organizational psychologist who writes about leadership teams.
 
 ## What this skill takes from it
 
-The 10 design rules in SKILL.md summarize the article's ideas in this skill's own words. The article belongs to Harvard Business Review and is not reproduced here. Read the original for Schwarz's full reasoning, his examples and his sample agenda.
+The 10 design rules in SKILL.md summarize the article's ideas in this skill's own words. The article belongs to its publisher and is not reproduced here. Read the original for Schwarz's full reasoning, his examples and his sample agenda.
 
 ## The idea in brief
 
