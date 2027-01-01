@@ -2,6 +2,12 @@
 
 Versions follow [semantic versioning](https://semver.org/). All six plugins share one version.
 
+## 1.1.0
+
+### Added
+
+- **Further reading** in 13 skills, linking to posts by Ashaki Sorrell on the same topic. Claude offers one only when you want to go deeper.
+
 ## 1.0.0
 
 ### Added
